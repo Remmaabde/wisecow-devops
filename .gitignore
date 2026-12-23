@@ -4,3 +4,7 @@ response
 .env.*
 !.env.example
 .DS_Store
+
+# Never commit private TLS keys
+tls/
+*.key

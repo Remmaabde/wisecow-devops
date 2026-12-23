@@ -1,8 +1,8 @@
 .git
 .github
-.gitignore
-README.md
+k8s
+argocd
+tls
+response
 *.log
 .env
-.env.*
-response
