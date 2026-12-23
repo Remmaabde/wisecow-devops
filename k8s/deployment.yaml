@@ -35,7 +35,7 @@ spec:
 
       containers:
         - name: wisecow
-          image: reemedris/wiscow:v2
+          image: reemedris/wiscow:
           imagePullPolicy: IfNotPresent
 
           ports:
